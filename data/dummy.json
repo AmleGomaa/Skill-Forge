@@ -1,0 +1,22 @@
+[
+  {
+    "username": "admin_user",
+    "email": "admin@skillforge.com",
+    "role": "ADMIN"
+  },
+  {
+    "username": "john_instructor",
+    "email": "john@skillforge.com",
+    "role": "INSTRUCTOR"
+  },
+  {
+    "username": "alice_student",
+    "email": "alice@skillforge.com",
+    "role": "STUDENT"
+  },
+  {
+    "username": "bob_student",
+    "email": "bob@skillforge.com",
+    "role": "STUDENT"
+  }
+]
